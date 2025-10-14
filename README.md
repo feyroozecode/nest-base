@@ -38,7 +38,7 @@ Un boilerplate moderne NestJS avec MongoDB, authentification JWT et TypeScript p
 ### 1. Cloner le projet
 
 ```bash
-git clone <votre-repo>
+git clone https://github.com/feyroozecode/nest-base.git
 cd nestjs-boilerplate
 ```
 
