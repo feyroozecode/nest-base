@@ -1,4 +1,4 @@
-# 🚀 NestJS Boilerplate
+# 🚀 NestJS Base Boilerplate
 
 Un boilerplate moderne NestJS avec MongoDB, authentification JWT et TypeScript pour démarrer rapidement vos projets d'API.
 
